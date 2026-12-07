@@ -58,7 +58,8 @@ All are harmless and the build succeeds.
 ### 2026-12-07 — Citation fix: Chatain (2014) SMJ
 - `content/publication/chatain-2014/cite.bib` had `volume = {13}` (the issue) and `pages = {1952-197}`.
   Corrected to volume 35, number 13, pages 1952--1971 (checked against Crossref, DOI 10.1002/smj.2188).
-  The CV carried the same error; the researcher is fixing it.
+  The CV carried the same error; the researcher fixed it and the corrected `Chatain CV 2026 12 07.pdf`
+  (17:13 build) replaced the site copy under the same filename.
 
 ### 2026-12-07 — CV updated to the 7 December 2026 version
 - Added `static/uploads/Chatain CV 2026 12 07.pdf` (12 pp., from `Research/Projects/CVs/`), repointed the
