@@ -5,7 +5,7 @@ project is structured and built). Latest snapshot handover: `HANDOVER_2026-11-18
 built from this directory (`github.com/chatain/website`, branch `main`, auto-deployed to
 GitHub Pages on push).
 
-_Last updated: 2026-11-18._
+_Last updated: 2026-12-07._
 
 ---
 
@@ -54,6 +54,10 @@ All are harmless and the build succeeds.
 ---
 
 ## Recently completed
+
+### 2026-12-07 — CV updated to the 7 December 2026 version
+- Added `static/uploads/Chatain CV 2026 12 07.pdf` (12 pp., from `Research/Projects/CVs/`), repointed the
+  Download CV link in `content/_index.md`, and `git rm`'d `Chatain CV 2026 06 30.pdf`.
 
 ### 2026-11-18 — SSRN link live for the Meta/Google cables working paper
 - SSRN approved abstract 7701484. Crossref confirms DOI 10.2139/ssrn.7701484 is *Meta and Google are Wiring
