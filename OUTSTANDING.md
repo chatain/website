@@ -1,7 +1,7 @@
 # Outstanding Work
 
 Status notes for olivierchatain.com. Companion to `../CLAUDE.md` (which documents how the
-project is structured and built). Latest snapshot handover: `HANDOVER_2026-11-18.md`. The live site is **https://olivierchatain.com** (no www; `www.` redirects there, HTTPS enforced),
+project is structured and built). Latest snapshot handover: `HANDOVER_2026-12-07.md`. The live site is **https://olivierchatain.com** (no www; `www.` redirects there, HTTPS enforced),
 built from this directory (`github.com/chatain/website`, branch `main`, auto-deployed to
 GitHub Pages on push).
 
